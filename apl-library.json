@@ -1,0 +1,20 @@
+{
+  "name": "langgraph_sdk",
+  "package": "langgraph-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة langgraph_sdk للغة APL",
+  "description": "مكتبة langgraph_sdk للغة APL. كلمات عربية للغة APL تلف حزمة langgraph_sdk.",
+  "entry": "langgraph_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langgraph-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langgraph_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langgraph_sdk"
+}
